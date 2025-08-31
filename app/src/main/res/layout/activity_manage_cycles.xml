@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/pink">
+
+    <EditText
+        android:id="@+id/etCycleName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cycle Name"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etCycleType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cycle Type"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etCyclePrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cycle Price"
+        android:inputType="numberDecimal"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnAddCycle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Cycle"
+        android:textColor="@android:color/white"
+        android:background="@color/purple"
+    android:padding="12dp"/>
+
+    <ListView
+        android:id="@+id/listViewCycles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

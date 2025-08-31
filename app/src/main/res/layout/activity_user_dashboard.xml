@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/pink">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="User Dashboard"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnEditProfile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit Profile"
+        android:padding="12dp"
+        android:backgroundTint="@color/purple"
+    android:textColor="@color/button_text_color"
+    android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnRentBicycle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rent a Bicycle"
+        android:padding="12dp"
+        android:backgroundTint="@color/purple"
+    android:textColor="@color/button_text_color"
+    android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnManagePayment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Payment Info"
+        android:padding="12dp"
+        android:backgroundTint="@color/purple"
+    android:textColor="@color/button_text_color"
+    android:layout_marginTop="10dp"/>
+
+
+
+    <Button
+        android:id="@+id/btnViewRentalInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Rental History"
+        android:padding="12dp"
+        android:backgroundTint="@color/purple"
+    android:textColor="@color/button_text_color"
+    android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnTypeofBicycle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Type of Bicycle"
+        android:padding="12dp"
+        android:backgroundTint="@color/purple"
+        android:textColor="@color/button_text_color"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:padding="12dp"
+        android:backgroundTint="@color/purple"
+    android:textColor="@color/button_text_color"
+    android:layout_marginTop="30dp"/>
+</LinearLayout>

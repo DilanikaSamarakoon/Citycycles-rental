@@ -1,0 +1,51 @@
+<resources>
+    <!-- 🎨 Basic Colors -->
+    <color name="black">#000000</color> <!-- Pure Black -->
+    <color name="white">#FFFFFF</color> <!-- Pure White -->
+
+    <!-- 🎨 Primary Theme Colors -->
+    <color name="primary">#00897B</color> <!-- Teal -->
+    <color name="primary_dark">#00695C</color> <!-- Dark Teal -->
+    <color name="accent">#D81B60</color> <!-- Pink Accent -->
+
+    <!-- 🎨 Button Colors -->
+    <color name="button_color">#00796B</color> <!-- Dark Cyan -->
+    <color name="button_text_color">#FFFFFF</color> <!-- White -->
+    <color name="button_disabled">#BDBDBD</color> <!-- Grey for Disabled Buttons -->
+
+    <!-- 🎨 Background Colors -->
+    <color name="background_light">#FAFAFA</color> <!-- Light Grey -->
+    <color name="background_dark">#263238</color> <!-- Dark Grey -->
+
+    <!-- 🎨 Shades of Gray -->
+    <color name="gray">#808080</color> <!-- Standard Gray -->
+    <color name="dark_gray">#555555</color> <!-- Dark Gray -->
+    <color name="light_gray">#E0E0E0</color> <!-- Light Gray (Fixed - Removed duplicate) -->
+
+    <!-- 🎨 Text Colors -->
+    <color name="text_primary">#212121</color> <!-- Dark Greyish Black -->
+    <color name="text_secondary">#757575</color> <!-- Light Grey -->
+    <color name="text_hint">#9E9E9E</color> <!-- Light Grey for Input Hints -->
+
+    <!-- 🎨 Input Field Styles -->
+    <color name="input_background">#FFFFFF</color> <!-- White for Input Fields -->
+    <color name="input_border">#B0BEC5</color> <!-- Light Blue Grey for Borders -->
+
+    <!-- 🎨 Error & Success Colors -->
+    <color name="error_color">#D32F2F</color> <!-- Red for Errors -->
+    <color name="success_color">#4CAF50</color> <!-- Green for Success Messages -->
+
+    <!-- 🎨 Additional Colors -->
+    <color name="teal_700">#00796B</color> <!-- Dark Cyan (Teal 700) -->
+    <color name="blue">#2196F3</color> <!-- Material Blue -->
+
+    <!-- 🎨 Divider and Line Colors -->
+    <color name="divider_color">#E0E0E0</color> <!-- Light Grey for Dividers -->
+
+    <!-- 🎨 Custom Green & White Colors -->
+    <color name="green">#4CAF50</color> <!-- Custom Green Color -->
+
+    <!-- 🎨 New Colors -->
+    <color name="pink">#D81B60</color> <!-- Pink Color -->
+    <color name="purple">#9C27B0</color> <!-- Purple Color -->
+</resources>
